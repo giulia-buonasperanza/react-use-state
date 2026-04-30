@@ -1,11 +1,11 @@
+import MainContent from "./MainPart/MainContent"
 
 
 function App() {
-  
-
-  return (
-    <hi>Learn Web Development</hi>
-  )
+  return <>
+    <h1>Learn Web Development</h1>
+    <MainContent/>
+</>  
 }
 
 export default App
